@@ -2,7 +2,7 @@
 
 ![Dashboard Page 1](/Images/Datajobs%20Dashboard%20Shot.png)
 
-[View interactive dashboard here on the Power BI Service]()
+[View interactive dashboard here on the Power BI Service](https://app.powerbi.com/view?r=eyJrIjoiMGE4NjYzZDQtNTQ0NS00MTIyLWIwM2EtNjdjMzYyZTg4MWE1IiwidCI6IjdlYzcyZWRiLTczY2UtNGNjOC1hODI1LWNiYzhjY2Y4NzZlZSJ9)
 
 ## Introduction
 
